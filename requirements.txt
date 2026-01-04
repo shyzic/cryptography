@@ -1,0 +1,6 @@
+web3==6.15.1
+eciespy==0.4.2
+python-dotenv==1.0.0
+eth-account==0.11.0
+colorama==0.4.6
+requests==2.31.0
